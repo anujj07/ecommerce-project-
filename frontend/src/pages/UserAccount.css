@@ -1,0 +1,72 @@
+.user-account-page {
+  min-height: calc(100vh - var(--navbar-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5rem 0;
+  background: #fff;
+}
+.user-card {
+  background: #fff;
+  border: 1.5px dashed #e0e0e0;
+  border-radius: 8px;
+  padding: 2.5rem 2rem 2rem 2rem;
+  box-shadow: none;
+  max-width: 420px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+.user-avatar {
+  width: 70px;
+  height: 70px;
+  background: #f6eed7;
+  color: #7d6b3c;
+  border-radius: 50%;
+  font-size: 2.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+.user-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.7rem;
+}
+.user-info {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 0.4rem;
+  width: 100%;
+}
+.edit-profile-btn {
+  margin-top: 1.2rem;
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.user-orders {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  border: 1.5px solid #eee;
+  border-radius: 8px;
+  padding: 2rem 2.5rem;
+}
+.user-orders h3 {
+  font-size: 1.15rem;
+  margin-bottom: 1.2rem;
+}
+.order-list-empty {
+  color: #bdbdbd;
+  font-size: 1.05rem;
+  text-align: center;
+}

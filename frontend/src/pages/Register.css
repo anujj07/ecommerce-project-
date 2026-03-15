@@ -1,0 +1,52 @@
+.register-page {
+  min-height: calc(100vh - var(--navbar-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 0;
+  background: #fff;
+}
+.register-form {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border: 1.5px dashed #e0e0e0;
+  border-radius: 8px;
+  padding: 2.5rem 2rem 2rem 2rem;
+  box-shadow: none;
+}
+.register-form h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+.form-row {
+  margin-bottom: 1.1rem;
+  display: flex;
+  flex-direction: column;
+}
+.form-row label {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+  color: #222;
+}
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="password"] {
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  background: #f6f6f6;
+}
+.register-btn {
+  width: 100%;
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 1rem 0;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  cursor: pointer;
+}

@@ -1,0 +1,18 @@
+# Node
+node_modules/
+
+# Vite
+dist/
+
+# Java
+/target/
+*.iml
+.idea/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
